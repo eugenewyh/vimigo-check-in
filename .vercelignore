@@ -1,0 +1,17 @@
+# Exclude backend and other non-frontend files from Vercel deployment
+backend/
+data/
+*.py
+*.pyc
+__pycache__/
+venv/
+.env
+.env.example
+*.sh
+*.md
+*.png
+
+# Test files
+test_*.py
+example_*.py
+inspect_pages.py

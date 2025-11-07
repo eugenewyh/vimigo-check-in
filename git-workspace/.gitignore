@@ -1,0 +1,71 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+backend/venv/
+*.egg-info/
+.pytest_cache/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+.next/
+out/
+build/
+dist/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+data/history.jsonl
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+test_*.py
+test_*.png
+example_*.py
+
+# Misc
+.cache/
+temp/
+*.png
+*.jpg
+*.jpeg
+
+# Old documentation (keep only README, DEPLOYMENT_GUIDE, DEPLOY_QUICKSTART)
+PROJECT_SUMMARY.md
+SETUP_CHECKLIST.md
+BROWSER_AUTOMATION_GUIDE.md
+FINAL_TEST.md
+RUN_TEST.md
+WHATS_NEW.md
+READY_TO_TEST.md
+QUICKSTART.md
+TESTING.md
+TEST_NOW.md
+GETTING_STARTED.md
+API_REVERSE_ENGINEERING.md
